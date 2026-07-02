@@ -1,0 +1,45 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ========== GLOBAL PAGE ========== */
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* ========== QUIZ CARD ========== */
+.quiz-card {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.answers-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.answer-button {
+  padding: 1rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.next-button {
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+}
